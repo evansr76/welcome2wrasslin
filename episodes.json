@@ -1,8 +1,14 @@
 {
-  "updatedAt": "2026-11-24T08:14:13.808Z",
+  "updatedAt": "2026-12-01T05:28:37.658Z",
   "channelId": "UCGINH-DM9Psuj0aTRsFhJZg",
   "channelUrl": "https://www.youtube.com/@Welcome2wrasslin",
   "episodes": [
+    {
+      "videoId": "00zqDIKDZoc",
+      "title": "Welcome 2 Wrasslin the PODCAST ep 103",
+      "published": "2026-12-01T03:37:55+00:00",
+      "url": "https://www.youtube.com/watch?v=00zqDIKDZoc"
+    },
     {
       "videoId": "nQ14l7p_XEc",
       "title": "Welcome 2  Wrasslin the PODCAST ep 102",
@@ -14,12 +20,6 @@
       "title": "Welcome 2 Wrasslin the PODCAST ep 101 \"Ben and George\"",
       "published": "2026-11-17T04:44:10+00:00",
       "url": "https://www.youtube.com/watch?v=6p2QY4fJyvg"
-    },
-    {
-      "videoId": "9j4xK6YBYfA",
-      "title": "Welcome 2 Wrasslin the PODCAST ep 100 \"Keepin it 100''",
-      "published": "2026-11-10T06:05:59+00:00",
-      "url": "https://www.youtube.com/watch?v=9j4xK6YBYfA"
     }
   ]
 }
